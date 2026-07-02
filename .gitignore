@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 빌드 스크립트(문서 생성용 내부 파일)
+.build_*.js
+.v3check_*.py
+
+# Office 임시 잠금 파일
+~$*.docx
+~$*.pptx
+
+# 실행 중 생성되는 파일
+sensor_log.csv
+face_log.csv
+attendance.csv
+photo_*.jpg
+capture_*.jpg
+alarm_*.jpg
+sense_hat_screenshot_*.png
+
+# Teachable Machine 모델(용량 큼 — 필요시 이 두 줄 삭제)
+tm_project/*.tflite
+tm_project/labels.txt
